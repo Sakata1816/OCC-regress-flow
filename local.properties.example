@@ -1,0 +1,4 @@
+# Скопируйте в local.properties и заполните. local.properties в git не попадает.
+
+# Номер, на который уходит SMS в otp/send (формат 998XXXXXXXXX)
+otp.phone=998XXXXXXXXX

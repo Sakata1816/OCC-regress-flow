@@ -1,0 +1,46 @@
+{
+  "pinfl": 12345678901234,
+  "userData": {
+    "common": {
+      "pinfl": 12345678901234,
+      "firstName": "Test",
+      "lastName": "IVANOV",
+      "middleName": "IVANOVICH",
+      "firstNameEn": "TEST",
+      "lastNameEn": "IVANOV",
+      "birthDate": "2005-11-01",
+      "gender": "1",
+      "citizenship": "860",
+      "birthPlace": "Andijon viloyati",
+      "birthCountryIdCbu": "123"
+    },
+    "doc": {
+      "docType": "ID КАРТА ГРАЖДАНИНА РЕСПУБЛИКИ УЗБЕКИСТАН",
+      "docTypeId": 55,
+      "passData": "AA0000000",
+      "issuedDate": "2021-10-10",
+      "expiryDate": "2031-10-10",
+      "issuedBy": "MVD RESPUBLIKI UZBEKISTAN"
+    },
+    "contact": {
+      "phone": 998000000000,
+      "email": "test@example.uz"
+    },
+    "address": {
+      "addressPermanent": "Andijon viloyati, Jalaquduq tumani",
+      "addressTemporary": "Andijon viloyati, Jalaquduq tumani",
+      "regPermanent": {
+        "countryId": "182",
+        "countryIdCbu": "123",
+        "region": "Andijon",
+        "regionIdCbu": "3",
+        "regionId": 17,
+        "district": "Jalaquduq",
+        "districtIdCbu": "11",
+        "districtId": "1702",
+        "address": "Andijon viloyati, Jalaquduq tumani",
+        "cadastre": "12345678901234"
+      }
+    }
+  }
+}

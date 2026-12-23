@@ -1,0 +1,11 @@
+.gradle/
+build/
+.idea/
+*.iml
+.kotlin/
+out/
+.DS_Store
+
+# локальные данные клиента
+local.properties
+testdata/dev-token-request.json
